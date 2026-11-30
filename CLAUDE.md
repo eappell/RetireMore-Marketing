@@ -14,7 +14,7 @@ The product itself lives in [`../Retire-Portal`](../Retire-Portal). Strategy doc
 
 **Brand**: RetireMore (renamed from RetireWise in March 2026)
 **Domain**: retiremore.com (currently serving on retiremore.now until the .com transfer completes)
-**Support**: support@retiremore.app
+**Support**: support@retiremore.com
 **Tagline**: *More Income. More Purpose. More Clarity.*
 **Positioning**: The only retirement platform that plans your entire life — finances, location, healthcare, purpose, and legacy — all in one place.
 **Trust pillars** (use these in copy):
